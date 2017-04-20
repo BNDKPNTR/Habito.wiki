@@ -1,12 +1,17 @@
-1. Telepítsük a saját gépünkre a docker-t
-  1.1 Konfiguráljuk 
-  **Ubuntu:**
+**1. Telepítsük a saját gépünkre a docker-t**
+
+  _Ubuntu:_
+
   https://docs.docker.com/engine/installation/linux/ubuntu/
-  **Windows 10:**
+
+  _Windows 10:_
+
   https://docs.docker.com/docker-for-windows/
-  **Más Windows:**
+
+  _Más Windows:_
+
   https://www.docker.com/products/docker-toolbox
 
-2. Töltsük le a repo-t
+**2. Töltsük le a repo-t**
 
-3. Futtassuk a docker build parancsot a repo gyökérben
+**3. Futtassuk a docker build parancsot a repo gyökérben**
