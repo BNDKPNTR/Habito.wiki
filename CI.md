@@ -1,1 +1,5 @@
-CI Travis
+## Rövid Ismertető
+Szeretnénk Continuous Integrationt bevezetni a projekthez, hogy minél hamarabb kiderüljön, ha a közös fejlesztés során valamilyen hiba miatt nem fordítható a kódbázis. Ehhez a Travis rendszerét használjuk, mert ingyenes és könnyen integrálható a GitHubbal.
+
+## Megoldás menete
+A feladat elvégzéséhez két fájlra van szükség: egy Gradle build script fájlra, ami az Android projekt fordításához kell és ez esetben adott volt, illetve egy Travis konfigurációs fájlra, ami a build környezetet készíti elő, majd delegálja a build feladatot a Gradle-nek. A fájlban felsoroljuk, hogy milyen kompponensekre van szükség (SDK, emulátor image, stb.), illetve indítunk egy emulátort, amin a tesztek le tudnak futni. Itt megakad a folyamat, valószínűleg azért, mert nem várja meg a Gradle build parancs, míg az emulátor elindul. Ezt próbáltam megoldani úgy, hogy az ADB_INSTALL_TIMEOUT globális változó értékét 10 percre állítottam, illetve a Gradle script fájlban is explicit megnöveltem a várakozási időt, de továbbra sem sikeres a fordítás. Ezek szerint lehet, hogy nem ez a hiba oka (bár SO kérdések alapján erre felé érdemes keresgélni), de log fájlokat nem sikerült kinyerni a build környezetből, hogy pontosabb képet kapjak.
