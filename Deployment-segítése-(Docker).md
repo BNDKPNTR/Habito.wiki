@@ -47,7 +47,7 @@ _Android OS Containerben, deployment valós csatlakoztatott android készülékr
 
 _Android Emuláció dockerben, deployment az emulált rendszerre_
 
-_Cheat sheet:_
+**_Cheat sheet:_**
 
 docker build -t imageName.                  // _Image készítése_
 
