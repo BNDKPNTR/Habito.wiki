@@ -22,6 +22,7 @@ https://github.com/docker/toolbox/issues/191
 Másoljuk át a C:\Users\USERDIR\.docker mappát a kívánt helyre.
 Töröljük a C:\Users\USERDIR\.docker\machine mappát
 Hard linkeljük a C:\Users\USERDIR\.docker\machine mappát az új helyre áthelyezett .docker\machine mappával:
+
 mklink /j C:\Users\USERDIR\.docker\machine ...\.docker\machine
   
 
