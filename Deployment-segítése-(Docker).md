@@ -11,6 +11,7 @@
   _Más Windows:_
 
   https://www.docker.com/products/docker-toolbox
+
 **1.1 Docker Image áthelyezése (Docker toolbox/windows)**
 
 Sajnos alapértelmezve a C:\Users\USERDIR\.docker mappába jönnek létre a VM-jeink, és a Docker toolbox-nak nincs alapértelmezett megoldása a mappa áthelyezésre...
