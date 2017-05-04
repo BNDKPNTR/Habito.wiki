@@ -10,4 +10,6 @@ _gradlew connectedAndroidTest_
 Az eredmények a következő mappába kerülnek:
 ./app/build/reports/coverage/debug
 
+index.html-en keresztül be tudjuk járni a különbözős statisztikákat osztályokra lebontva.
+
 
