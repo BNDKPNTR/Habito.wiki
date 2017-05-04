@@ -42,19 +42,33 @@ Kész imageket le tudunk tölteni a Docker-Hub-ról a **docker pull ** parancs s
 _Cheat sheet:_
 
 docker build -t imageName.                  // _Image készítése_
+
 docker run -p 4000:80 imageName             // _-p: 4000-es port mappelése a 80-as portra _
+
 docker ps                                   // _Futó konténerek listázása_
+
 docker stop <hash>                          // _Konténer leállítása _
+
 docker ps -a                                // _Összes konténer listázása_
+
 docker kill <hash>                          // _Konténer kilövése_
+
 docker rm <hash>                            // _Konténer eltávolítása_
+
 docker rm $(docker ps -a -q)                // _Összes konténer eltávolítássa_
+
 docker images -a                            // _Összes Image listázása_
+
 docker rmi <imagename>                      // _Adott Image törlése_
+
 docker rmi $(docker images -q)              // _Összes Image eltávolítása_   
+
 docker login                                // _Bejelentkez a Docker-Hub fiókunba_
+
 docker tag <image> username/repository:tag  // _Image megjelölése egy érvényes repository névvel_
+
 docker push username/repository:tag         // _Image feltöltése  Docker-Hub-ra_
+
 docker run username/repository:tag          // _Image futtatása_
 
 
