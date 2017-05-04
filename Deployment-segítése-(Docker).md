@@ -39,6 +39,14 @@ Kész imageket le tudunk tölteni a Docker-Hub-ról a **docker pull ** parancs s
 
 **docker run <image>** paranccsal el tudjuk indítani a konténerünket, majd ebben a környezetbe tudjuk deployolni a szoftverünket.
 
+Deployment lehetséges megközelítések:
+
+_Chrome + arc welder _
+     
+_Android OS Containerben, deployment valós csatlakoztatott android készülékre (jelen megoldás)_
+
+_Android Emuláció dockerben, deployment az emulált rendszerre_
+
 _Cheat sheet:_
 
 docker build -t imageName.                  // _Image készítése_
