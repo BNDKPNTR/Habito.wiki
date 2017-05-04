@@ -36,5 +36,6 @@ Kész imageket le tudunk tölteni a Docker-Hub-ról a **docker pull ** parancs s
 Ügyelni kell arra, hogy érvényes repository nevet adjunk meg, ezt pedig a **docker tag <image> username/repository** segítségével tehetjük meg, ezután már le fog futni a docker **push username/repository**.
 
 **4. Container indítása**
+
 **docker run <image>** paranccsal el tudjuk indítani a konténerünket, majd ebben a környezetbe tudjuk deployolni a szoftverünket.
 
