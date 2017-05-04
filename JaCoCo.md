@@ -3,8 +3,9 @@ Jelenleg Android studio szükséges a JaCoCo futtatásához, Importáljuk Androi
 
 Navigáljunk a projekt gyökérkönyvtárába konzolon keresztül, majd adjuk ki a következő parancs valamelyikét:
 
-gradlew createDebugCoverageReport
-gradlew connectedAndroidTest
+_gradlew createDebugCoverageReport_
+
+_gradlew connectedAndroidTest_
 
 Az eredmények a következő mappába kerülnek:
 ./app/build/reports/coverage/debug
