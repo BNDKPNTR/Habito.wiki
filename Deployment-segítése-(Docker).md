@@ -36,16 +36,11 @@ Kész imageket le tudunk tölteni a Docker-Hub-ról a **docker pull ** parancs s
 Ügyelni kell arra, hogy érvényes repository nevet adjunk meg, ezt pedig a **docker tag <image> username/repository** segítségével tehetjük meg, ezután már le fog futni a docker **push username/repository**.
 
 **4. Container indítása**
-
+Váltsunk át a projekt mappájára docker toolboxban.
 **docker run <image>** paranccsal el tudjuk indítani a konténerünket, majd ebben a környezetbe tudjuk deployolni a szoftverünket.
 
-Deployment lehetséges megközelítések:
-
-_Chrome + arc welder _
-     
-_Android OS Containerben, deployment valós csatlakoztatott android készülékre (jelen megoldás)_
-
-_Android Emuláció dockerben, deployment az emulált rendszerre_
+pl.:
+docker run --tty --interactive --volume=$(pwd):/opt/workspace --workdir=/opt/workspace --rm <image>  /bin/sh -c "./gradlew build"
 
 **_Cheat sheet:_**
 
